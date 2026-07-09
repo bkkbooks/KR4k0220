@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR4k0220/kf/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 三俠劍第一部清張傑鑫著目錄第一回立松棚英雄大聚會設鏢局統轄十三省第二回丟欽差失而複見捉秦尤大鬧臺灣第三回五龍二俠二打蓮花湖老劍客出首力解重圍第四回英雄店劉士英行竊碧霞山勝三爺遭殃第五回勝子川二下南七省趙昆福逃亡雙龍山第六回僧道較藝梅花莊英雄暗探白蓮寺第七回隱逸樓勝英盜金印九龍山五女救三俠
+  hash: sha256:885745fe3017710b9395204e0f3e558028da6cfa3c06f9adc562a6f28966556d
+  markers:
+  - {type: 'tls:head', offset: 0, content: '', id: KR4k0220_kf_000-h.1}
+metadata:
+  title: 三俠劍
+  edition:
+    short: kf
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0220.xml
+hash: sha256:c9d6de2eedac0e319a651766d2ebde1b5637f85d3c0a520677d370237d75b5b2

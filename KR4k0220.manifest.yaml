@@ -1,0 +1,120 @@
+canonical_identifier: bkk:krp/KR4k0220/v1
+canonical_location: https://kanripo.org/bkk/KR4k0220/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:80d2d927b8deb12efb4a2db45a88623d21d8eb0caa5df4e1fce34edd8ec300b3
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0220_000.yaml, hash: 'sha256:c52a2276b1489e4f50408aca2eddc4c5220755c88c383e37926eba21ba82a079'}
+  - {seq: 1, filename: KR4k0220_001.yaml, hash: 'sha256:99cec694bf2e9691ce61761c1f815696f1a2f003241a9e78d86e2cd991c63d55'}
+  - {seq: 2, filename: KR4k0220_002.yaml, hash: 'sha256:d36620f8ea458c8f88560b799357befb413050d3095d8a2f957608ae3a2414d5'}
+  - {seq: 3, filename: KR4k0220_003.yaml, hash: 'sha256:0adca5905552c42395819328f0d13b794f42043bbf0edfbd44be1f53621ea275'}
+  - {seq: 4, filename: KR4k0220_004.yaml, hash: 'sha256:005f69e9945d1f7ca44cc714d9671bdcb75338ae62efd3739d8226276ec3046f'}
+  - {seq: 5, filename: KR4k0220_005.yaml, hash: 'sha256:f9e08a724431e82532c9a3a486c84ed9914bf88183af7bb3d6d2d8e65f192d8a'}
+  - {seq: 6, filename: KR4k0220_006.yaml, hash: 'sha256:1f513bb59595ebd9263fdfeb7b6af566548e37bc3bc992f9e13f9a5eeec37e0f'}
+  - {seq: 7, filename: KR4k0220_007.yaml, hash: 'sha256:334744bc59d733335fd8aab1c6bc81dc8e3ab9d528e80deb5995139f2bd947c3'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0220_000.markers.yaml, hash: 'sha256:604ff37cb17b543be6053df6d46b616a662f6f882dcfb396735ed435542d5c01'}
+  - {seq: 1, role: markers, filename: assets/KR4k0220_001.markers.yaml, hash: 'sha256:fe328d13f06c555502078509eee73bc92caa92579bd8a3c214d77cff088a8086'}
+  - {seq: 2, role: markers, filename: assets/KR4k0220_002.markers.yaml, hash: 'sha256:932d3dadb18b84f170c7df8efb23447e09191df77bb03d091c12cda504f3e447'}
+  - {seq: 3, role: markers, filename: assets/KR4k0220_003.markers.yaml, hash: 'sha256:f63b727f09e3919c6c0135c7dda5f2e6ad037bda1050076e1296b67533273c60'}
+  - {seq: 4, role: markers, filename: assets/KR4k0220_004.markers.yaml, hash: 'sha256:327a1911d68d24f8286fd575da179e97ed39af2a56c0b55170870deadf200bd9'}
+  - {seq: 5, role: markers, filename: assets/KR4k0220_005.markers.yaml, hash: 'sha256:747b4f241ddcefd85c3766eb1ed77801a95f10507feb97e5cbc72ae2427a9e82'}
+  - {seq: 6, role: markers, filename: assets/KR4k0220_006.markers.yaml, hash: 'sha256:b08113b3ff1f5d03cd481c67b7f0db8b917806c98bbd73535e2c254bdc1bdaab'}
+  - {seq: 7, role: markers, filename: assets/KR4k0220_007.markers.yaml, hash: 'sha256:45a3adf5601e5f7a7bd7f3b4fa059f946932fa64f2d85467c6429230cfb5170c'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0220_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 144
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0220_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 162136
+  label: 第一回
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0220_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 132176
+  label: 第二回
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0220_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 165411
+  label: 第三回
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0220_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 132179
+  label: 第四回
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0220_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 131623
+  label: 第五回
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0220_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 132857
+  label: 第六回
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0220_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 101613
+  label: 第七回
+  type: section
+  level: 1
+metadata:
+  title: 三俠劍
+  identifiers:
+    krp: KR4k0220
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0220.xml
+  edition:
+    short: bkk
+hash: sha256:b9303fd8f61f7714ad7091b9934fd364d0aca5099ee1daf07f1b44a24674cec8
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20

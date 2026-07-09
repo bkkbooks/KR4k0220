@@ -1,0 +1,117 @@
+canonical_identifier: bkk:krp/KR4k0220/kf/v1
+canonical_location: https://kanripo.org/bkk/KR4k0220/kf/v1
+canonical_set:
+  identifier: bkk:charset/cjk-v1
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+assets:
+  parts:
+  - {seq: 0, filename: KR4k0220_000-kf.yaml, hash: 'sha256:c9d6de2eedac0e319a651766d2ebde1b5637f85d3c0a520677d370237d75b5b2'}
+  - {seq: 1, filename: KR4k0220_001-kf.yaml, hash: 'sha256:9b33ce11e6b9c056c2c8b8d48754c30f3e44bc96fb7bf03acebfa7eda2cbdc4f'}
+  - {seq: 2, filename: KR4k0220_002-kf.yaml, hash: 'sha256:a2734662baddf986ca753cad49b8e3ae503fe654fc43bd07aa46560659d6a17a'}
+  - {seq: 3, filename: KR4k0220_003-kf.yaml, hash: 'sha256:c56e9d0badc87fb7e9f092fe232c3b9a4dd98a06451c8211acaba374318a380d'}
+  - {seq: 4, filename: KR4k0220_004-kf.yaml, hash: 'sha256:0dff6dd6634b7ced25b97f31eb8bb51842ee050d43b05ceaae066ee2c3cded22'}
+  - {seq: 5, filename: KR4k0220_005-kf.yaml, hash: 'sha256:fe9075b9603d49f9e8feb0d47db2e83ab1098338205bbb35adf95ebaa3c0dfa6'}
+  - {seq: 6, filename: KR4k0220_006-kf.yaml, hash: 'sha256:717ff8eb7e25bcea25fecb93c2293785e9fc1dea72fdee0f8747df688fb6ae43'}
+  - {seq: 7, filename: KR4k0220_007-kf.yaml, hash: 'sha256:00b11630582c13b0542ca1fc3eb6433a40d2c17472e2501b414ecad0feefe2a7'}
+  markers:
+  - {seq: 0, role: markers, filename: assets/KR4k0220_000-kf.markers.yaml, hash: 'sha256:52e65557e631f24b03240805037d5ee62ef38cb64808a84d44edffa39bf92fda'}
+  - {seq: 1, role: markers, filename: assets/KR4k0220_001-kf.markers.yaml, hash: 'sha256:ecdc3f62e07d5df3847a5af42704da1f5078c35d8362c99ab8fc2bd89f97f197'}
+  - {seq: 2, role: markers, filename: assets/KR4k0220_002-kf.markers.yaml, hash: 'sha256:c4771e111b1c6373d0c37206490a00cb59d9de666b6697c906695e8c2eb51557'}
+  - {seq: 3, role: markers, filename: assets/KR4k0220_003-kf.markers.yaml, hash: 'sha256:d0c45d81b85038a2262763a59d0060cc081908006e364072073b863c6852d591'}
+  - {seq: 4, role: markers, filename: assets/KR4k0220_004-kf.markers.yaml, hash: 'sha256:8a1f88aae24da92e343ecc808d7aa485e7af4ecdc57f80c8268eedd6726e20c2'}
+  - {seq: 5, role: markers, filename: assets/KR4k0220_005-kf.markers.yaml, hash: 'sha256:65b1e9a28546333606bc1dbf4fc7bc4cbb8383d7258c6bf84abdb10af16fc335'}
+  - {seq: 6, role: markers, filename: assets/KR4k0220_006-kf.markers.yaml, hash: 'sha256:6bfdaa8b5c63ab38ea0b6a5893d3ce6009ec38b9531b6f033e341decf3521b07'}
+  - {seq: 7, role: markers, filename: assets/KR4k0220_007-kf.markers.yaml, hash: 'sha256:de07f849547fa2731f252fff7ce344a80d5a3640b3aa0b292af874f110d57056'}
+table_of_contents:
+- ref:
+    seq: 0
+    marker_id: KR4k0220_kf_000-h.1
+    span:
+    - body
+    - 0
+    - 144
+  label: ''
+  type: section
+  level: 1
+- ref:
+    seq: 1
+    marker_id: KR4k0220_kf_001-h.1
+    span:
+    - body
+    - 0
+    - 162136
+  label: 第一回
+  type: section
+  level: 1
+- ref:
+    seq: 2
+    marker_id: KR4k0220_kf_002-h.1
+    span:
+    - body
+    - 0
+    - 132176
+  label: 第二回
+  type: section
+  level: 1
+- ref:
+    seq: 3
+    marker_id: KR4k0220_kf_003-h.1
+    span:
+    - body
+    - 0
+    - 165411
+  label: 第三回
+  type: section
+  level: 1
+- ref:
+    seq: 4
+    marker_id: KR4k0220_kf_004-h.1
+    span:
+    - body
+    - 0
+    - 132179
+  label: 第四回
+  type: section
+  level: 1
+- ref:
+    seq: 5
+    marker_id: KR4k0220_kf_005-h.1
+    span:
+    - body
+    - 0
+    - 131623
+  label: 第五回
+  type: section
+  level: 1
+- ref:
+    seq: 6
+    marker_id: KR4k0220_kf_006-h.1
+    span:
+    - body
+    - 0
+    - 132857
+  label: 第六回
+  type: section
+  level: 1
+- ref:
+    seq: 7
+    marker_id: KR4k0220_kf_007-h.1
+    span:
+    - body
+    - 0
+    - 101613
+  label: 第七回
+  type: section
+  level: 1
+metadata:
+  title: 三俠劍
+  identifiers:
+    krp: KR4k0220
+  tags:
+    kr-categories: KR4k
+  source:
+    repository: tls-texts
+    path: data/tls/KR4k0220.xml
+  edition:
+    short: kf
+hash: sha256:b9ae47501cbabad0ecb1aaf8b73281eeed49dc8792c3faccb73a4afed19bcf32
