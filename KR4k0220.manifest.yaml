@@ -17,9 +17,9 @@ assets:
   - {seq: 0, role: markers, filename: assets/KR4k0220_000.markers.yaml, hash: 'sha256:604ff37cb17b543be6053df6d46b616a662f6f882dcfb396735ed435542d5c01'}
   - {seq: 1, role: markers, filename: assets/KR4k0220_001.markers.yaml, hash: 'sha256:fe328d13f06c555502078509eee73bc92caa92579bd8a3c214d77cff088a8086'}
   - {seq: 2, role: markers, filename: assets/KR4k0220_002.markers.yaml, hash: 'sha256:932d3dadb18b84f170c7df8efb23447e09191df77bb03d091c12cda504f3e447'}
-  - {seq: 3, role: markers, filename: assets/KR4k0220_003.markers.yaml, hash: 'sha256:f63b727f09e3919c6c0135c7dda5f2e6ad037bda1050076e1296b67533273c60'}
-  - {seq: 4, role: markers, filename: assets/KR4k0220_004.markers.yaml, hash: 'sha256:327a1911d68d24f8286fd575da179e97ed39af2a56c0b55170870deadf200bd9'}
-  - {seq: 5, role: markers, filename: assets/KR4k0220_005.markers.yaml, hash: 'sha256:747b4f241ddcefd85c3766eb1ed77801a95f10507feb97e5cbc72ae2427a9e82'}
+  - {seq: 3, role: markers, filename: assets/KR4k0220_003.markers.yaml, hash: 'sha256:2e14ac39365fa57c8f18ccf7f7111675ef82499c6dd9b8ce435e2d31a87e298a'}
+  - {seq: 4, role: markers, filename: assets/KR4k0220_004.markers.yaml, hash: 'sha256:a3aed4d756f33164f2ae0a5a5c3bb976f120edcaf773752b33e6a29f2ba1a4d6'}
+  - {seq: 5, role: markers, filename: assets/KR4k0220_005.markers.yaml, hash: 'sha256:204aaecf27a7b65dcd4c17782598d43eb915953caacc1bc4197a11323bcdc73c'}
   - {seq: 6, role: markers, filename: assets/KR4k0220_006.markers.yaml, hash: 'sha256:b08113b3ff1f5d03cd481c67b7f0db8b917806c98bbd73535e2c254bdc1bdaab'}
   - {seq: 7, role: markers, filename: assets/KR4k0220_007.markers.yaml, hash: 'sha256:45a3adf5601e5f7a7bd7f3b4fa059f946932fa64f2d85467c6429230cfb5170c'}
 table_of_contents:
@@ -114,7 +114,7 @@ metadata:
     path: data/tls/KR4k0220.xml
   edition:
     short: bkk
-hash: sha256:b9303fd8f61f7714ad7091b9934fd364d0aca5099ee1daf07f1b44a24674cec8
+hash: sha256:3b3b0602a8bc96bab1f0cab110772e536f39c5808c305375e44bf244d7d6808d
 mappings:
 - canonical_identifier: bkk:mapping/variant-fold-v1
   hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
